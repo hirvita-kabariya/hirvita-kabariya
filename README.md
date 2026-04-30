@@ -24,9 +24,3 @@ I'm a student passionate about building things with **Python**, **Machine Learni
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hirvita-kabariya)
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hirvita-kabariya&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirvita-kabariya&layout=compact&theme=default&hide_border=true" height="160" />
-</p>
